@@ -24,7 +24,7 @@ const ExperienceCard = ({ org }: { org: Organisation }) => {
     const [isOpen, setIsOpen] = useState(false);
 
     return (
-        <div className={`flex flex-col sm:flex-row justify-start items-start lg:items-center gap-2 sm:gap-8 lg:gap-12 w-full max-w-[360px] md:max-w-[900px] lg:max-w-[1000px] py-3 px-6 lg:px-8 rounded-lg bg-[#18181B] backdrop-blur-lg shadow-xl overflow-hidden transition-all duration-600`}>
+        <div  className={`flex flex-col sm:flex-row justify-start items-start lg:items-center gap-2 sm:gap-8 lg:gap-12 w-full max-w-[360px] md:max-w-[900px] lg:max-w-[1000px] py-3 px-6 lg:px-8 rounded-lg bg-[#18181B] backdrop-blur-lg shadow-xl overflow-hidden transition-all duration-600 cursor-pointer`}>
 
             {/* LEFT SIDE */}
             <div className="relative h-18 w-18 sm:h-25 sm:w-25 lg:h-35 lg:w-35 rounded-full overflow-hidden mt-4 lg:mt-0 shrink-0">
